@@ -70,10 +70,10 @@ export default function Programs() {
     ],
     "Financial Courses": [
       {
-        title: "Capital Markets Mastery",
-        description: "Trading, Investing & Wealth Creation",
-        details: "For people having Curiosity and Eagerness to Explore the World of Investment",
-        icon: "📈",
+        title: "Learn Finance Easy Way",
+        description: "The Path to Financial Literacy",
+        details: "Learn Finance the easy way through our curated video content. Watch and learn at your own pace.",
+        icon: "💰",
         hasModal: true
       },
       {
@@ -82,7 +82,15 @@ export default function Programs() {
         details: "For people who are yet to Start Saving and Learn Money Matters",
         icon: "💰",
         hasModal: true
+      },
+      {
+        title: "Capital Markets Mastery",
+        description: "Trading, Investing & Wealth Creation",
+        details: "For people having Curiosity and Eagerness to Explore the World of Investment",
+        icon: "📈",
+        hasModal: true
       }
+      
     ]
     
   };
@@ -280,6 +288,10 @@ export default function Programs() {
                       <p className="text-black font-semibold">Visit <a href="https://vidya-margadarshi.com">Vidya Margadarshi</a></p>
                     </div>
                     <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-bold animate-pulse">Study Abroad</p>
+                      <p className="text-gray-700 text-sm mt-2">Get details about studying abroad. Information on Universities, Courses, Eligibility and Scholarship opportunities available now!.</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
                       <p className="text-black font-semibold">Professional Colleges</p>
                       <p className="text-gray-700 text-sm mt-2">Find Engineering, Medical, Architecture Colleges in Karnataka.</p>
                     </div>
@@ -296,10 +308,7 @@ export default function Programs() {
                       <p className="text-gray-700 text-sm mt-2">Explore various career opportunities according to courses right from 10th grade.</p>
                       <p className="text-gray-700 text-sm mt-2">Identify the path based on Science, Commerce, Arts or Humanities stream.</p>
                     </div>
-                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
-                      <p className="text-black font-semibold">Global Search</p>
-                      <p className="text-gray-700 text-sm mt-2">Various options to search from - Place, College, Course, Rank.</p>
-                    </div>
+                    
                   </div>
                 </div>
               )}
@@ -641,6 +650,32 @@ export default function Programs() {
                       <div>
                         <p className="text-black font-semibold">Time: 7:30 PM - 9:30 PM (Mon-Fri)</p>
                       </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+
+              {selectedCourse.title === "Learn Finance Easy Way" && (
+                <div>
+                  <div className="mb-6 p-4 bg-gray-100 rounded border-l-4 border-[#D84C00]">
+                    <p className="text-black font-semibold text-lg">Learn at Your Own Pace</p>
+                    <p className="text-gray-700 mt-2">Watch our curated video playlist and build your financial knowledge step by step.</p>
+                  </div>
+
+                  <div className="bg-gray-100 p-6 rounded border border-[#D84C00] flex items-center gap-4">
+                    <span className="text-4xl">▶️</span>
+                    <div>
+                      <p className="text-black font-semibold text-lg mb-1">YouTube Playlist</p>
+                      <a
+                        href="https://www.youtube.com/playlist?list=PLACEHOLDER"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#D84C00] font-semibold hover:underline"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        Watch: Learn Finance Easy Way →
+                      </a>
                     </div>
                   </div>
                 </div>

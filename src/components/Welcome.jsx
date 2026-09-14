@@ -18,7 +18,7 @@ export default function Welcome() {
         <span>
           
           <span className="blinking-colorful">
-            <a href="https://vidya-margadarshi.com">Vidya Margadarshi in now live</a>
+            <a href="https://www.youtube.com/playlist?list=PLVmAzWNyK5io">Basics of Finance. Watch Videos on YouTube Now </a>. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now get information on studying abroad, Universities and Courses. Visit <a href="https://vidya-margadarshi.com">Vidya Margadarshi</a> for more details. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
           </span>
           {/* Enroll to have an immersive hands-on experience at iksha institute of technologies. */}
         </span>
