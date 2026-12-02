@@ -18,7 +18,8 @@ export default function Welcome() {
         <span>
           
           <span className="blinking-colorful">
-            <a href="https://www.youtube.com/playlist?list=PLVmAzWNyK5io">Basics of Finance. Watch Videos on YouTube Now </a>. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now get information on studying abroad, Universities and Courses. Visit <a href="https://vidya-margadarshi.com">Vidya Margadarshi</a> for more details. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            🚀 NEW: <a href="#courses">AI / ML Research Capstone</a> for final-year B.E. (AI &amp; ML) students.  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            🎓 Now on <a href="https://vidya-margadarshi.com">vidya margadarshi</a>: Career Assessment, India-level Educational Opportunities and Global Universities in India. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
           </span>
           {/* Enroll to have an immersive hands-on experience at iksha institute of technologies. */}
         </span>

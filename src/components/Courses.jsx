@@ -41,6 +41,13 @@ export default function Programs() {
         details: "Foundational Machine Learning Course",
         icon: "🎓",
         hasModal: true
+      },
+      {
+        title: "AI / ML Research Capstone",
+        description: "Research a Real-World Problem with ML",
+        details: "For final-year B.E. (AI & ML) students: pick a domain, identify a real problem and research your way to a solution",
+        icon: "🔬",
+        hasModal: true
       }
     ],
     "Workshops for Engineering Students": [
@@ -469,6 +476,72 @@ export default function Programs() {
                       <div>
                         <p className="text-black font-semibold">Duration</p>
                         <p className="text-gray-700 text-sm">4 to 6 Months, depending on Fasttrack on Normal Pace</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {selectedCourse.title === "AI / ML Research Capstone" && (
+                <div>
+                  <div className="mb-8 p-4 bg-gray-100 rounded border-l-4 border-[#D84C00]">
+                    <p className="text-[#D84C00] text-lg font-semibold">🎯 Don't just build a project. Research one.</p>
+                    <p className="text-gray-700 mt-2">A mentored, time-framed programme that takes final-year students from data-science basics to a research-backed solution for a real-world problem.</p>
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-black mb-6">Programme Journey</h3>
+                  <div className="space-y-4 mb-8">
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-semibold">📊 1. Foundations of Data Science & Machine Learning</p>
+                      <p className="text-gray-700 text-sm mt-2">Working with data, exploratory analysis, core ML algorithms and how to evaluate models.</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-semibold">🧭 2. Choose a Domain</p>
+                      <p className="text-gray-700 text-sm mt-2">Finance, Healthcare, Cybersecurity, Agriculture or Education — explore the domain, its data and its open challenges.</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-semibold">🔍 3. Identify a Real-World Problem</p>
+                      <p className="text-gray-700 text-sm mt-2">Survey existing work, pick one meaningful problem and frame it as a clear research question.</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-semibold">🧪 4. Deep Dive Towards a Solution</p>
+                      <p className="text-gray-700 text-sm mt-2">Build baselines, experiment, iterate and evaluate your approach against the research question.</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded border-l-4 border-[#D84C00]">
+                      <p className="text-black font-semibold">📝 5. Report & Present</p>
+                      <p className="text-gray-700 text-sm mt-2">Document your methodology and findings as a research report and present your work.</p>
+                    </div>
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-black mb-6">Guidance Provided On</h3>
+                  <div className="grid md:grid-cols-2 gap-4 mb-8">
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">🤖 All aspects of Machine Learning</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">🌐 Domain exploration</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">🎯 Problem identification</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">🛠️ Working towards the solution</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">📚 Basics of research — literature survey, methodology, writing</p>
+                    </div>
+                    <div className="bg-gray-100 p-4 rounded">
+                      <p className="text-black font-semibold">⏱️ Time-framed milestones and mentor reviews</p>
+                    </div>
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-black mb-6">Who Should Join</h3>
+                  <div className="space-y-3">
+                    <div className="bg-gray-100 p-4 rounded border border-[#D84C00] flex items-start gap-3">
+                      <span className="text-xl">🎓</span>
+                      <div>
+                        <p className="text-black font-semibold">Students in the final year of B.E. (AI & ML)</p>
+                        <p className="text-gray-700 text-sm">Ideal for your final-year project — a research-based, time-framed project you can confidently present and showcase.</p>
                       </div>
                     </div>
                   </div>
