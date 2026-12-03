@@ -4,16 +4,14 @@ export default function Programs() {
 
   
   const courseCategories = {
-    "Career Guidance": [
-      {
-        title: "Vidya Margadarshi",
-        description: "A Web based Career Guidance Application for Students",
-        details: "Professional Courses, Colleges, Career Path for 10th grade students, Interaction with Professionals",
-        icon: "💻",
-        hasModal: true
-      }
-    ],
     "Courses for Computer Science Students": [
+      {
+        title: "AI / ML Research Capstone",
+        description: "Research a Real-World Problem with ML",
+        details: "For final-year B.E. (AI & ML) students: pick a domain, identify a real problem and research your way to a solution",
+        icon: "🔬",
+        hasModal: true
+      },
       {
         title: "SDLC Course",
         description: "Master Software Development Lifecycle",
@@ -41,15 +39,19 @@ export default function Programs() {
         details: "Foundational Machine Learning Course",
         icon: "🎓",
         hasModal: true
-      },
+      }
+      
+    ],
+    "Career Guidance": [
       {
-        title: "AI / ML Research Capstone",
-        description: "Research a Real-World Problem with ML",
-        details: "For final-year B.E. (AI & ML) students: pick a domain, identify a real problem and research your way to a solution",
-        icon: "🔬",
+        title: "Vidya Margadarshi",
+        description: "A Web based Career Guidance Application for Students",
+        details: "Professional Courses, Colleges, Career Path for 10th grade students, Interaction with Professionals",
+        icon: "💻",
         hasModal: true
       }
     ],
+    
     "Workshops for Engineering Students": [
       {
         title: "Career Readiness workshops",
